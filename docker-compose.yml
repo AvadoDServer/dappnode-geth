@@ -1,11 +1,11 @@
 version: '3.4'
 services:
   ethchain-geth.public.dappnode.eth:
-    image: 'ethchain-geth.public.dappnode.eth:10.0.86'
+    image: 'ethchain-geth.public.dappnode.eth:10.0.87'
     build:
       context: ./build
       args:
-        VERSION: v1.17.10
+        VERSION: v1.17.11
     volumes:
       - 'ethchain-geth:/root/.ethereum/ethchain-geth'
     ports:
